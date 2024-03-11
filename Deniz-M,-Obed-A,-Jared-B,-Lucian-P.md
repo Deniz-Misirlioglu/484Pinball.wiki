@@ -11,4 +11,8 @@ Jared: Responsible for creating the scoring/display system. An OLED display will
 
 
 Game Logic (How the game works)
-
+1.
+2.
+3.
+4.
+5.
