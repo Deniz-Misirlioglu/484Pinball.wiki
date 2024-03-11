@@ -23,3 +23,6 @@ Game Logic (How the game works):
 ***
 
 ![Untitled_Draft-1](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/0d23a610-5445-42ec-9504-18eff11a8283)
+
+***
+![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/c31a8670-a44a-4941-bfde-04309bef8468)
