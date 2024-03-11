@@ -8,3 +8,7 @@ Deniz: Responsible for creating a random moving ball blocker which moves horizon
 Lucian: Responsible for creating the flipper system. Plan on using either a servo for each flipper or a solenoid depending on what works best with the ball and a 5V supply. This depends on which one can flip the ball better. There is also a possibility to add a simple open-and-close system for the holes in the back to change the playfield a little.
 
 Jared: Responsible for creating the scoring/display system. An OLED display will be used to present the score, when a jackpot is hit, and when a different game state is reached. An Arduino will be used as a central hub to connect all the other systems and to read output from those systems to control the score and game states.
+
+
+Game Logic (How the game works)
+
