@@ -12,8 +12,8 @@ Jared: Responsible for creating the scoring/display system. An OLED display will
 
 Game Logic (How the game works)
 1. The user clicks button at the bottom of the machine which activates the plunger and launches ball into playfield
-2. Once the ball is in play, the buttons on the side to engage the paddles keeping the ball in play
-3.
-4.
+2. Once the ball is in play, the user will use the buttons on the side to engage the paddles keeping the ball in play
+3. The user will try to hit the scoring buttons as much as possible, If the marble enters into one of the two holes at the top, more points are awarded
+4. Obstables such as the conveyer belt will try to block the user from reaching the extra point buttons
 5.
 ![Untitled_Draft-1](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/0d23a610-5445-42ec-9504-18eff11a8283)
