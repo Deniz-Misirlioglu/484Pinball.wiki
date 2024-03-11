@@ -10,6 +10,8 @@ Lucian: Responsible for creating the flipper system. Plan on using either a serv
 Jared: Responsible for creating the scoring/display system. An OLED display will be used to present the score, when a jackpot is hit, and when a different game state is reached. An Arduino will be used as a central hub to connect all the other systems and to read output from those systems to control the score and game states.
 
 
+***
+
 Game Logic (How the game works)
 1. The user clicks button at the bottom of the machine which activates the plunger and launches ball into playfield
 2. Once the ball is in play, the user will use the buttons on the side to engage the paddles keeping the ball in play
