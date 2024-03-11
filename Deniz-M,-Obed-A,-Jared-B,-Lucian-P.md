@@ -9,10 +9,11 @@ Lucian: Responsible for creating the flipper system. Plan on using either a serv
 
 Jared: Responsible for creating the scoring/display system. An OLED display will be used to present the score, when a jackpot is hit, and when a different game state is reached. An Arduino will be used as a central hub to connect all the other systems and to read output from those systems to control the score and game states.
 
-![Untitled_Draft-1](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/0d23a610-5445-42ec-9504-18eff11a8283)
+
 Game Logic (How the game works)
 1. User clicks button which activates the plunger and launches ball into playfield
 2.
 3.
 4.
 5.
+![Untitled_Draft-1](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/0d23a610-5445-42ec-9504-18eff11a8283)
