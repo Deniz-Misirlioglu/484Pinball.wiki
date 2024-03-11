@@ -12,12 +12,12 @@ Jared: Responsible for creating the scoring/display system. An OLED display will
 
 ***
 
-Game Logic (How the game works)
-1. The user clicks button at the bottom of the machine which activates the plunger and launches ball into playfield
-2. Once the ball is in play, the user will use the buttons on the side to engage the paddles keeping the ball in play
-3. The user will try to hit the scoring buttons as much as possible, If the marble enters into one of the two holes at the top, more points are awarded
-4. Obstacles such as the conveyer belt will try to block the user from reaching the extra point buttons
-5. Once the ball falls between the paddles the game is over and the score of the player is displayed
+Game Logic (How the game works):
+1. The user clicks the button at the bottom of the machine to activate the plunger and launch the ball into playfield.
+2. Once the ball is in play, the user uses the buttons on the sides of the machine to engage the paddles, keeping the ball in play.
+3. The goal of the game is to hit the scoring buttons as much as possible. If the marble enters into one of the two holes at the top, the user gains more points.
+4. Obstacles such as the conveyer belt will try to block the user from reaching the extra point buttons.
+5. Once the ball falls between the paddles, the game is over and the score of the player is displayed.
 
 
 ***
