@@ -18,4 +18,6 @@ Game Logic (How the game works)
 5. Once the ball falls between the paddles the game is over and the score of the player is displayed
 
 
+***
+
 ![Untitled_Draft-1](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/0d23a610-5445-42ec-9504-18eff11a8283)
