@@ -16,4 +16,6 @@ Game Logic (How the game works)
 3. The user will try to hit the scoring buttons as much as possible, If the marble enters into one of the two holes at the top, more points are awarded
 4. Obstacles such as the conveyer belt will try to block the user from reaching the extra point buttons
 5. Once the ball falls between the paddles the game is over and the score of the player is displayed
+
+
 ![Untitled_Draft-1](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/0d23a610-5445-42ec-9504-18eff11a8283)
