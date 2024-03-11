@@ -11,7 +11,7 @@ Jared: Responsible for creating the scoring/display system. An OLED display will
 
 
 Game Logic (How the game works)
-1. User clicks button which activates the plunger and launches ball into playfield
+1. The user clicks button at the bottom of the machine which activates the plunger and launches ball into playfield
 2.
 3.
 4.
