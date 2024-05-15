@@ -23,9 +23,9 @@ Initially, I designed the plunger with one solenoid
 ## OLED Screen - Jared
 A scoreboard and scoring system was designed for the pinball machine. This included an OLED screen, an Arduino, a break beam sensor, and an IR sensor.
 When the game starts a countdown begins. It will count down from 5 seconds then the user launches the ball. The score will start counting up while the game is being played. If the ball crosses the IR sensor, which is behind the paddles, then the game will be over. The scoreboard will display a game over the screen with a 10-second countdown before starting a new 5-second pre-game countdown. While the game is being played, if the user makes it through the holes on the top then the score gets a 2x multiplier. 
-
 <p align="center">
 <img src="https://i0.wp.com/randomnerdtutorials.com/wp-content/uploads/2019/05/ESP32-ESP8266-Arduino-OLED-Display-font.jpg" height = "300" width="300"/>
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/c132f3a9-e937-4b7c-92cb-5db9ee9d4782" height = "300" width="300"/>
 
 <div align="center">
 Figure X: OLED Display  
