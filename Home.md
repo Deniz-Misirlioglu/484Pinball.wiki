@@ -20,7 +20,6 @@ Figure 1: Pinball Machine
 ## Launcher - Obed
 Initially, I designed the plunger with one solenoid 
 
-![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/0e27619f-eaf0-433a-a5aa-37bee7dc2998)
 ![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/92cc2d95-271d-4308-ba4c-9b968d67ce4f)
 ![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/4cc3ea24-885f-4ce2-9b4f-f5ad7f42b955)
 ![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/8fe8102c-eee6-4469-850e-0b130581c7f9)
