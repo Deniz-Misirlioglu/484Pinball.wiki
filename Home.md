@@ -24,6 +24,63 @@ Initially, I designed the plunger with one solenoid
 A scoreboard and scoring system was designed for the pinball machine. This included an OLED screen, an Arduino, a break beam sensor, and an IR sensor.
 When the game starts a countdown begins. It will count down from 5 seconds then the user launches the ball. The score will start counting up while the game is being played. If the ball crosses the IR sensor, which is behind the paddles, then the game will be over. The scoreboard will display a game over the screen with a 10-second countdown before starting a new 5-second pre-game countdown. While the game is being played, if the user makes it through the holes on the top then the score gets a 2x multiplier. 
 
+A finite state machine coded in Arduino to track all the states.
+```
+// read the state of the sensors
+  sensorState = digitalRead(SENSORPIN);
+  gameEndSensorState = digitalRead(GAME_END_SENSORPIN);
+
+  unsigned long currentTime = millis();
+  unsigned long elapsedTime = currentTime - countdownStartTime;
+
+  // check if the countdown is done
+  if (!gameStarted && elapsedTime >= countdownDuration) {
+    gameStarted = true;
+  }
+
+  // check if the sensor beam is broken
+  if (sensorState == LOW && gameStarted) {
+    if (!jackpotReached) {
+      jackpotReached = true;
+      lastJackpotTime = millis();
+      score *= 2; // Double the score for jackpot
+      gameResume = true;
+      countdownStartTime = millis();
+      countdownDuration = 5000; // 5 seconds countdown to resume the game
+    }
+  } else {
+    if (jackpotReached && millis() - lastJackpotTime >= 5000) {
+      jackpotReached = false;
+      gameResume = false;
+    }
+  }
+
+  // check if the game end sensor beam is broken
+  if (gameEndSensorState == LOW) {
+    if (jackpotReached) {
+      gameResume = false;
+      jackpotReached = false;
+      countdownStartTime = millis();
+      countdownDuration = 5000; // 5 seconds countdown to resume the game
+    } else {
+      gameOver = true;
+      countdownStartTime = millis();
+      countdownDuration = 10000; // 10 seconds countdown to start a new game
+    }
+  }
+
+  // Update the score every 0.1 seconds if not in jackpot pause or game over, and game has started
+  if (millis() - lastScoreUpdate >= 100 && !jackpotReached && !gameOver && gameStarted) {
+    score++;
+    lastScoreUpdate = millis();
+  }
+
+  // Update the scoreboard or display countdown
+  updateDisplay();
+
+  lastState = sensorState;
+```
+
 ## Combined System
 
 ## Conclusion
