@@ -23,6 +23,7 @@ Here is the circuit for the two solenoids.
 
 
 
+
 ## Pinball Blocker - Deniz
 For the pinball blocker, I wanted to create a object that would move back on forward on the playfield as an obstacle to the player. 
 With this in mind I had a prototyped design of creating a conveyer belt, on which one side would rotate moving a belt across the
