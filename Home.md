@@ -15,19 +15,35 @@ Figure 1: Pinball Machine
 
 ## Flippers
 
+
+
 ## Pinball Blocker - Deniz
 For the pinball blocker, I wanted to create a object that would move back on forward on the playfield as an obstacle to the player. 
 With this in mind I had a prototyped design of creating a conveyer belt, on which one side would rotate moving a belt across the
 playfield which had an object attached to it. A continuous servo motor was used due to its precise positioning relative to using 
 a stepper motor. If a stepper motor was used instead, another device would be needed to control the movement of the belt. 
 <p align="center">
-<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/2764fbcc-1856-4419-acdc-661abeb26af9" height = "350" width="600"/>
 
-
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/5ba608f3-4e1b-48b8-8484-7af0f52ba74d" height = "450" width="700"/>
 <div align="center">
-Figure X: Conveyer Belt System
+Figure X: Above Board View
 </div>
-</p>  
+<br>
+<br>
+</p>
+
+<p align="center">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/0f96805c-da8e-450c-8be9-469d58b0dec7" height = "450" width="700"/>
+<div align="center">
+Figure X: Below Board Conveyer Belt System
+</div>
+
+<br>
+<br>
+</p>
+
+  <span style="color:blue">some *blue* text</span>.
+In the figure above, the blue box outlines the Washer with the continuous servo motor attached. The red box outlines the other washer which allows the belt to move back and forward. The green box outlines the attachment that is used to connect the belt together, and move the object above the board.
 
 
 ## Launcher - Obed
