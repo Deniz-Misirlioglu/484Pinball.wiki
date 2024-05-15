@@ -91,6 +91,10 @@ This block checks to see if the IR sensor has been triggered. If it is, the game
 
   lastState = sensorState;
 ```
+### Cost
+OLED Screen - $6.99 (1)
+Break Beam Sensor - $3.54 (1)
+IR Sensor - $9.99 (2)
 
 ## Combined System
 
