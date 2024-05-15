@@ -107,7 +107,8 @@ Figure X: OLED Display
 </div>
 </p>  
 <br> 
-  
+
+### Code
 A finite state machine coded in Arduino to track all the states.
 This code starts by reading the sensors and starting the timers.
 ```
