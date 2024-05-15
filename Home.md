@@ -20,6 +20,13 @@ Figure 1: Pinball Machine
 ## Launcher - Obed
 Initially, I designed the plunger with one solenoid 
 
+![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/0e27619f-eaf0-433a-a5aa-37bee7dc2998)
+![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/4cc3ea24-885f-4ce2-9b4f-f5ad7f42b955)
+![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/8fe8102c-eee6-4469-850e-0b130581c7f9)
+![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/e2608518-fe99-45c7-917a-2a0ed7819960)
+
+
+
 ## OLED Screen - Jared
 A scoreboard and scoring system was designed for the pinball machine. This included an OLED screen, an Arduino, a break beam sensor, and an IR sensor.
 When the game starts a countdown begins. It will count down from 5 seconds then the user launches the ball. The score will start counting up while the game is being played. If the ball crosses the IR sensor, which is behind the paddles, then the game will be over. The scoreboard will display a game over the screen with a 10-second countdown before starting a new 5-second pre-game countdown. While the game is being played, if the user makes it through the holes on the top then the score gets a 2x multiplier. 
