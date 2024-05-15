@@ -1,1 +1,1 @@
-Welcome to the 484Pinball wiki!
+# Galaxy Pinball Machine
