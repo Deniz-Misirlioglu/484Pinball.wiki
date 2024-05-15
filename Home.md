@@ -17,7 +17,8 @@ Figure 1: Pinball Machine
 
 ## Pinball Blocker
 
-## Launcher
+## Launcher - Obed
+Initially, I designed the plunger with one solenoid 
 
 ## OLED Screen - Jared
 A scoreboard and scoring system was designed for the pinball machine. This included an OLED screen, an Arduino, a break beam sensor, and an IR sensor.
