@@ -21,7 +21,7 @@ Figure 1: Pinball Machine
 For the pinball blocker, I wanted to create a object that would move back on forward on the playfield as an obstacle to the player. 
 With this in mind I had a prototyped design of creating a conveyer belt, on which one side would rotate moving a belt across the
 playfield which had an object attached to it. A continuous servo motor was used due to its precise positioning relative to using 
-a stepper motor. If a stepper motor was used instead, another device would be needed to control the movement of the belt. 
+a stepper motor. If a stepper motor was used instead, another device would be needed to control the movement of the belt. The device was powered with an Arduino supplying 5V.
 
 
 ### Design 
