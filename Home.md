@@ -15,7 +15,20 @@ Figure 1: Pinball Machine
 
 ## Flippers
 
-## Pinball Blocker
+## Pinball Blocker - Deniz
+For the pinball blocker, I wanted to create a object that would move back on forward on the playfield as an obstacle to the player. 
+With this in mind I had a prototyped design of creating a conveyer belt, on which one side would rotate moving a belt across the
+playfield which had an object attached to it. A continuous servo motor was used due to its precise positioning relative to using 
+a stepper motor. If a stepper motor was used instead, another device would be needed to control the movement of the belt. 
+<p align="center">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/2764fbcc-1856-4419-acdc-661abeb26af9" height = "350" width="600"/>
+
+
+<div align="center">
+Figure X: Conveyer Belt System
+</div>
+</p>  
+
 
 ## Launcher - Obed
 Initially, I designed the plunger with one solenoid 
