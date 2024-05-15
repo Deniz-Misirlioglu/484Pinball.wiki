@@ -47,23 +47,17 @@ Here is a check to see if the countdown is done to start the game then checks if
 ```
   // check if the countdown is done
   if (!gameStarted && elapsedTime >= countdownDuration) {
-    gameStarted = true;
+    ...
   }
 
   // check if the sensor beam is broken
   if (sensorState == LOW && gameStarted) {
     if (!jackpotReached) {
-      jackpotReached = true;
-      lastJackpotTime = millis();
-      score *= 2; // Double the score for jackpot
-      gameResume = true;
-      countdownStartTime = millis();
-      countdownDuration = 5000; // 5 seconds countdown to resume the game
+      ...
     }
   } else {
     if (jackpotReached && millis() - lastJackpotTime >= 5000) {
-      jackpotReached = false;
-      gameResume = false;
+      ...
     }
   }
 ```
@@ -72,14 +66,9 @@ This block checks to see if the IR sensor has been triggered. If it is, the game
   // check if the game end sensor beam is broken
   if (gameEndSensorState == LOW) {
     if (jackpotReached) {
-      gameResume = false;
-      jackpotReached = false;
-      countdownStartTime = millis();
-      countdownDuration = 5000; // 5 seconds countdown to resume the game
+      ...
     } else {
-      gameOver = true;
-      countdownStartTime = millis();
-      countdownDuration = 10000; // 10 seconds countdown to start a new game
+      ...
     }
   }
 
