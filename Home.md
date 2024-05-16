@@ -218,7 +218,7 @@ For the ball return system, we created the return so if the ball landed inside t
 
 ***
 ## Conclusion
-
+Overall the project went well. Complications occurred and building this design was challenging. In the end the pinball machine functioned properly and allowed users to play some fun games of pinball. 
 ### Youtube Link
 https://www.youtube.com/shorts/_XN6GvY_ujE
 ***
