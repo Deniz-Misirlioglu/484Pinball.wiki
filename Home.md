@@ -19,6 +19,22 @@ For the flippers, I wanted to drive them with a solenoid. I used 2 12V 2A soleno
 Here is the circuit for the two solenoids.
 <br/>
 <p align="center">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/blob/main/circuit.PNG">
+
+<div align="center">
+Figure 2: Flipper circuit
+</div>
+</p> 
+<br/>
+<p align="center">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/blob/main/flippersloenoid.PNG">
+
+<div align="center">
+Figure 3: Flippers and Solenoids
+</div>
+</p> 
+
+
 
 
 ## Pinball Blocker - Deniz
