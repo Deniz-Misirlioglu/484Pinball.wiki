@@ -203,7 +203,7 @@ After all individual parts were built, the system was then combined to work as o
 Figure X: Combined System 
 </div>
 </p>  
-The ```red``` Arduino was used to power the OLED screen, while also giving power to the other Arduino. The ``` green ``` Arduino was used to control the pinball blocker. 
+The red Arduino was used to power the OLED screen, while also giving power to the other Arduino. The green Arduino was used to control the pinball blocker. 
 
 ***
 
@@ -214,8 +214,7 @@ The ```red``` Arduino was used to power the OLED screen, while also giving power
 Figure X: Ball Return 
 </div>
 </p>
-The ```red```
- Arduino was used to power the OLED screen, while also giving power to the other Arduino. The ```green``` Arduino was used to control the pinball blocker.  
+For the ball return system, we created the return so if the ball landed inside the two holes at the top, it would fall down and roll on a ramp. This ramp was then directed towards the back right side of the machine, in which we placed a cup to collect and hold the fallen balls.
 
 ***
 ## Conclusion
