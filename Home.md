@@ -35,6 +35,16 @@ Figure 3: Flippers and Solenoids
 </div>
 </p> 
 <br/>
+
+<p align="center">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/blob/main/buttons1.PNG">
+
+<div align="center">
+Figure 3: Flippers and Solenoids
+</div>
+</p> 
+<br/>
+
 The final design with the new buttons and working solenoid are shown below and in the demo video.
 
 
