@@ -20,7 +20,7 @@ For the flippers, I wanted to drive them with a solenoid. I used 2 12V 2A soleno
 Here is the circuit for the two solenoids. The inductors are being used to represent the solenoids. The diodes are 1N4007 diodes.
 <br/>
 <p align="center">
-<img src="https://github.com/Deniz-Misirlioglu/484Pinball/blob/main/circuit.PNG">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/Images/blob/main/circuit.PNG">
 
 <div align="center">
 Figure 2: Flipper circuit
@@ -28,7 +28,7 @@ Figure 2: Flipper circuit
 </p> 
 <br/>
 <p align="center">
-<img src="https://github.com/Deniz-Misirlioglu/484Pinball/blob/main/flippersloenoid.PNG">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/Images/blob/main/flippersloenoid.PNG">
 
 <div align="center">
 Figure 3: Flippers and Solenoids
