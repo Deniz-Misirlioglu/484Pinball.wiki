@@ -199,13 +199,27 @@ IR Sensor - $9.99 (2)
 After all individual parts were built, the system was then combined to work as one continuous pinball game. In this project 2 Arduinos were used and a 12V power supply gave the necessary power to the flippers and the launchers in parallel. 
 <p align="center">
 <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/dc9ee1fd-96e3-44a4-b32d-3d1d8e035a0c" height = "500" width="500"/>
-
 <div align="center">
-Figure X: OLED Display  
+Figure X: Combined System 
 </div>
-The ```red``` Arduino was used to power the OLED screen, while also giving power to the other Arduino. The ```green``` Arduino was used to control the pinball blocker. 
 </p>  
+The ```red``` Arduino was used to power the OLED screen, while also giving power to the other Arduino. The ``` green ``` Arduino was used to control the pinball blocker. 
+
+***
+
+
+<p align="center">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/1abeb527-ce77-4823-9392-d729783aa07a" height = "500" width="500"/>
+<div align="center">
+Figure X: Ball Return 
+</div>
+</p>
+The ```red```
+ Arduino was used to power the OLED screen, while also giving power to the other Arduino. The ```green``` Arduino was used to control the pinball blocker.  
+
+***
 ## Conclusion
 
 ### Youtube Link
 https://www.youtube.com/shorts/_XN6GvY_ujE
+***
