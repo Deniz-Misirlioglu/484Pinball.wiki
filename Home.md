@@ -196,7 +196,14 @@ Break Beam Sensor - $3.54 (1)
 IR Sensor - $9.99 (2)
 
 ## Combined System
+After all individual parts were built, the system was then combined to work as one continuous pinball game. In this project 2 Arduinos were used and a 12V power supply gave the necessary power to the flippers and the launchers in parallel. 
+<p align="center">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/9398f1b2-bd20-4b23-8314-a003fa248bf0" height = "500" width="500"/>
 
+<div align="center">
+Figure X: OLED Display  
+</div>
+</p>  
 ## Conclusion
 
 ### Youtube Link
