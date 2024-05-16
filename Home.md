@@ -40,7 +40,7 @@ Figure 3: Flippers and Solenoids
 <img src="https://github.com/Deniz-Misirlioglu/484Pinball/blob/main/buttons1.PNG">
 
 <div align="center">
-Figure 3: Flippers and Solenoids
+Figure 4: Buttons
 </div>
 </p> 
 <br/>
