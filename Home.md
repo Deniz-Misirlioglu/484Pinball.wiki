@@ -13,7 +13,7 @@ For this project, our group decided to make a galaxy-themed pinball machine. Our
 </div>
 </p>  
 
-## Flippers - Lucian Pfister
+## Flippers - Lucian
 For the flippers, I wanted to drive them with a solenoid. I used 2 12V 2A solenoids that I bought on Amazon for $12 each. The flippers were 3D printed and have a pole that goes through the cardboard with a washer holding it in place on the bottom. The solenoids were put under the flippers to drive them up and they were connected to the solenoid with rubber bands. This gave the solenoid room to move a little on the flipper and reduce friction. There were 250V 3A buttons used because of the high current. The solenoids were powered with a 12V supply and had a flyback diode to prevent back current.
 <br/>
 
@@ -149,6 +149,11 @@ Button
 </div>
 </p>
 <br><br/>
+
+### Cost
+Solenoids - $9.99 (2)
+Diode - $0.25 (1)
+Button - $0.50 (1)
 
 ## OLED Screen - Jared
 A scoreboard and scoring system was designed for the pinball machine. This included an OLED screen, an Arduino, a break beam sensor, and an IR sensor.
