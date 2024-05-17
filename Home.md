@@ -244,7 +244,7 @@ For the ball return system, we created the return so if the ball landed inside t
 
 ***
 ## Conclusion
-Overall the project went well. It was fairly complex, so we faced some complications when putting together our system. But in the end, our machine functioned properly and allowed users to play some fun games of pinball. In took around 15 hours to complete this project, and the total cost was around $90.
+Overall the project went well. It was fairly complex, so we faced some complications when putting together our system. But in the end, our machine functioned properly and allowed users to play some fun games of pinball. It took around 15 hours to complete this project, and the total cost was around $90.
 ### Youtube Link
 https://www.youtube.com/shorts/_XN6GvY_ujE
 ***
