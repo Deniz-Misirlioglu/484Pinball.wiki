@@ -86,7 +86,7 @@ In the figure above, the ```blue``` box outlines the Washer with the continuous 
 Servo myservo;
 
 ```
-This code initialized the continous servo motor with the Servo.h Arduino library.
+This code initialized the continuous servo motor with the Servo.h Arduino library.
 ```
 void setup() {
   myservo.attach(9); // Servo 1 connected to pin 9
@@ -98,7 +98,7 @@ void loop() {
   moveServo1();
 }
 ```
-This code sets up the continous servo motor to pin 9, and writes it with 90 (No Movement) and run the move function in the loop
+This code sets up the continuous servo motor to pin 9, and writes it with 90 (No Movement) and run the move function in the loop
 ```
 void moveServo1() {
   myservo.write(0);
@@ -114,9 +114,9 @@ void moveServo1() {
   delay(1000);
 }
 ```
-This code is used to make the continous motor spin for 4.8 seconds down the playfield. The motor then spins back for 4.8 seconds repeatedly.
+This code is used to make the continuous motor spin for 4.8 seconds down the playfield. The motor then spins back for 4.8 seconds repeatedly.
 ## Launcher - Obed
-Initially, I designed the plunger with one solenoid 
+Initially, I designed the plunger with a wooden golf tee attached to one solenoid. During initial testing, this prototype seemed to work fairly well; however, once I transferred my design onto the playfield, I quickly realized that one solenoid would not be strong enough for our purposes. I eventually settled on a design that involved the use of two solenoids wired together in series with the golf tee acting as a base for the marble.
 
 ![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/92cc2d95-271d-4308-ba4c-9b968d67ce4f)
 ![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/5a5713d2-1d1c-412f-856d-c7a8f301c6e6)
