@@ -120,19 +120,20 @@ Initially, I designed the plunger with a wooden golf tee attached to one solenoi
 
 <p align="center">
 <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/4c480926-6a62-4f43-a847-f2d5caf41ed0">
-
 <div align="center">
 Launcher Circuit
 </div>
 </p>
 
-<p align="center">
-<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/e2608518-fe99-45c7-917a-2a0ed7819960">
+<br><br/>
 
+<p align="center">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/e2608518-fe99-45c7-917a-2a0ed7819960" height = "450" width="700">
 <div align="center">
 Initial Design
 </div>
 </p>
+<br><br/>
 
 ![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/92cc2d95-271d-4308-ba4c-9b968d67ce4f)
 ![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/5a5713d2-1d1c-412f-856d-c7a8f301c6e6)
