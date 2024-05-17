@@ -127,7 +127,7 @@ Launcher Circuit
 <br><br/>
 
 <p align="center">
-<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/e2608518-fe99-45c7-917a-2a0ed7819960" height = "220" width="470">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/e2608518-fe99-45c7-917a-2a0ed7819960" height = "220" width="450">
 <div align="center">
 Initial Design
 </div>
