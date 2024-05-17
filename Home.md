@@ -9,7 +9,7 @@ For this project, our group decided to make a galaxy-themed pinball machine. Our
 
 
 <div align="center">
-Figure 1: Pinball Machine
+ Pinball Machine
 </div>
 </p>  
 
@@ -23,7 +23,7 @@ Here is the circuit for the two solenoids. The inductors are being used to repre
 <img src="https://github.com/Deniz-Misirlioglu/484Pinball/blob/main/Images/circuit.PNG">
 
 <div align="center">
-Figure 2: Flipper circuit
+Flipper circuit
 </div>
 </p> 
 <br/>
@@ -31,7 +31,7 @@ Figure 2: Flipper circuit
 <img src="https://github.com/Deniz-Misirlioglu/484Pinball/blob/main/Images/flippersloenoid.PNG">
 
 <div align="center">
-Figure 3: Flippers and Solenoids
+Flippers and Solenoids
 </div>
 </p> 
 <br/>
@@ -40,7 +40,7 @@ Figure 3: Flippers and Solenoids
 <img src="https://github.com/Deniz-Misirlioglu/484Pinball/blob/main/Images/buttons1.PNG">
 
 <div align="center">
-Figure 4: Buttons
+Buttons
 </div>
 </p> 
 <br/>
@@ -60,7 +60,7 @@ a stepper motor. If a stepper motor was used instead, another device would be ne
 <p align="center">
 <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/5ba608f3-4e1b-48b8-8484-7af0f52ba74d" height = "450" width="700"/>
 <div align="center">
-Figure X: Above Board View
+Above Board View
 </div>
 <br>
 <br>
@@ -69,7 +69,7 @@ Figure X: Above Board View
 <p align="center">
 <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/0f96805c-da8e-450c-8be9-469d58b0dec7" height = "450" width="700"/>
 <div align="center">
-Figure X: Below Board Conveyer Belt System
+ Below Board Conveyer Belt System
 </div>
 
 <br>
@@ -134,7 +134,7 @@ When the game starts a countdown begins. It will count down from 5 seconds then 
 <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/c132f3a9-e937-4b7c-92cb-5db9ee9d4782" height = "300" width="300"/>
 
 <div align="center">
-Figure X: OLED Display  
+OLED Display  
 </div>
 </p>  
 <br> 
@@ -200,7 +200,7 @@ After all individual parts were built, the system was then combined to work as o
 <p align="center">
 <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/dc9ee1fd-96e3-44a4-b32d-3d1d8e035a0c" height = "500" width="500"/>
 <div align="center">
-Figure X: Combined System 
+Combined System 
 </div>
 </p>  
 The red Arduino was used to power the OLED screen, while also giving power to the other Arduino. The green Arduino was used to control the pinball blocker. 
@@ -211,7 +211,7 @@ The red Arduino was used to power the OLED screen, while also giving power to th
 <p align="center">
 <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/1abeb527-ce77-4823-9392-d729783aa07a" height = "500" width="500"/>
 <div align="center">
-Figure X: Ball Return 
+Ball Return 
 </div>
 </p>
 For the ball return system, we created the return so if the ball landed inside the two holes at the top, it would fall down and roll on a ramp. This ramp was then directed towards the back right side of the machine, in which we placed a cup to collect and hold the fallen balls.
