@@ -116,8 +116,9 @@ void moveServo1() {
 ```
 This code is used to make the continuous motor spin for 4.8 seconds down the playfield. The motor then spins back for 4.8 seconds repeatedly.
 ## Launcher - Obed
-Initially, I designed the plunger with a wooden golf tee attached to one solenoid. During initial testing, this prototype seemed to work fairly well; however, once I transferred my design onto the playfield, I quickly realized that one solenoid would not be strong enough for our purposes. I eventually settled on a design that involved the use of two solenoids wired together in series with the golf tee acting as a base for the marble.
+Initially, I designed the plunger with a wooden golf tee attached to one solenoid. During initial testing, this prototype seemed to work fairly well; however, once I transferred my design onto the playfield, I quickly realized that one solenoid would not be strong enough for our purposes. I eventually settled on a design that involved the use of two solenoids wired together in series with the golf tee acting as a base for the marble. To drive the solenoids, we used a 12V power supply, and to prevent back current, we attached a flyback diode to the circuit. Once I had a working system, I incorporated a button into the circuit to manually engage the launcher when pushed. 
 
+![circuit2](https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/4c480926-6a62-4f43-a847-f2d5caf41ed0)
 ![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/92cc2d95-271d-4308-ba4c-9b968d67ce4f)
 ![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/5a5713d2-1d1c-412f-856d-c7a8f301c6e6)
 ![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/4cc3ea24-885f-4ce2-9b4f-f5ad7f42b955)
