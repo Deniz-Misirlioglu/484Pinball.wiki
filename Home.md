@@ -148,7 +148,6 @@ Redefined Design
 Button
 </div>
 </p>
-<br><br/>
 
 ### Cost
 Solenoids - $9.99 (2)
