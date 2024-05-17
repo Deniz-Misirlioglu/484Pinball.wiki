@@ -135,25 +135,25 @@ Initial Design
 </p>
 <br><br/>
 
+
 <p align="center">
-  <table>
+  <table style="border-collapse: collapse; margin: auto;">
     <tr>
-      <td style="padding-right: 10px;">
+      <td style="padding-right: 10px; border: none;">
         <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/92cc2d95-271d-4308-ba4c-9b968d67ce4f" height="249" width="334">
       </td>
-      <td style="padding-left: 10px;">
+      <td style="padding-left: 10px; border: none;">
         <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/5a5713d2-1d1c-412f-856d-c7a8f301c6e6" height="249" width="334">
       </td>
     </tr>
     <tr>
-      <td colspan="2" align="center">
+      <td colspan="2" align="center" style="border: none; background: none;">
         Refined Design
       </td>
     </tr>
   </table>
 </p>
 <br><br/>
-
 
 
 
