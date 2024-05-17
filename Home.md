@@ -136,19 +136,26 @@ Initial Design
 <br><br/>
 
 <p align="center">
-  <div style="display: flex; justify-content: center; align-items: center; gap: 20px;">
-    <div>
-      <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/92cc2d95-271d-4308-ba4c-9b968d67ce4f" height="249" width="334">
-    </div>
-    <div>
-      <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/5a5713d2-1d1c-412f-856d-c7a8f301c6e6" height="249" width="334">
-    </div>
-  </div>
-  <div align="center">
-    Refined Design
-  </div>
+  <table>
+    <tr>
+      <td style="padding-right: 10px;">
+        <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/92cc2d95-271d-4308-ba4c-9b968d67ce4f" height="249" width="334">
+      </td>
+      <td style="padding-left: 10px;">
+        <img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/5a5713d2-1d1c-412f-856d-c7a8f301c6e6" height="249" width="334">
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        Refined Design
+      </td>
+    </tr>
+  </table>
 </p>
 <br><br/>
+
+
+
 
 ![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/4cc3ea24-885f-4ce2-9b4f-f5ad7f42b955)
 ![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/8fe8102c-eee6-4469-850e-0b130581c7f9)
