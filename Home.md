@@ -124,11 +124,10 @@ Initially, I designed the plunger with a wooden golf tee attached to one solenoi
 Launcher Circuit
 </div>
 </p>
-
 <br><br/>
 
 <p align="center">
-<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/e2608518-fe99-45c7-917a-2a0ed7819960" height = "250" width="500">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/e2608518-fe99-45c7-917a-2a0ed7819960" height = "220" width="500">
 <div align="center">
 Initial Design
 </div>
@@ -143,13 +142,13 @@ Redefined Design
 </p>
 <br><br/>
 
-
-
-![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/4cc3ea24-885f-4ce2-9b4f-f5ad7f42b955)
-![image](https://github.com/Deniz-Misirlioglu/484Pinball/assets/104803792/8fe8102c-eee6-4469-850e-0b130581c7f9)
-
-
-
+<p align="center">
+<img src="https://github.com/Deniz-Misirlioglu/484Pinball/assets/95976933/e6576b1c-c864-43b4-8f86-b70952e262e8" height="249" width="334">
+<div align="center">
+Button
+</div>
+</p>
+<br><br/>
 
 ## OLED Screen - Jared
 A scoreboard and scoring system was designed for the pinball machine. This included an OLED screen, an Arduino, a break beam sensor, and an IR sensor.
