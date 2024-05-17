@@ -150,9 +150,7 @@ Button
 </p>
 
 ### Cost
-Solenoids - $9.99 (2)
-Diode - $0.25 (1)
-Button - $0.50 (1)
+Solenoids - $9.99 (2x). Diode - $0.25 (1x). Button - $0.50 (1x).
 
 ## OLED Screen - Jared
 A scoreboard and scoring system was designed for the pinball machine. This included an OLED screen, an Arduino, a break beam sensor, and an IR sensor.
